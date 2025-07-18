@@ -21,3 +21,8 @@ API Swagger:
 
 Docker Compose Link:
 https://github.com/shopizer-ecommerce/shopizer-docker-compose/blob/master/docker-compose.yml
+
+Other Links:
+https://shopizer-ecommerce.github.io/documentation/docker.html
+https://shopizer-ecommerce.github.io/documentation/architecture/
+https://shopizer-ecommerce.github.io/documentation/what-is-shopizer.html
