@@ -1,4 +1,4 @@
-Sample Applications with Three Tier Architactures
+Sample Applications with Three Tier Architectures
 1. Shopizer
    Git Repo:
    git clone https://github.com/shopizer-ecommerce/shopizer-docker-compose.git
