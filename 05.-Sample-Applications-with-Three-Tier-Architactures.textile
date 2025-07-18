@@ -9,7 +9,7 @@ Register
 Then
 Use that Creds to login
 
-Admin Login Credetials
+Admin Login Credentials
 http://localhost:4200/#/auth
   Admin app credentials
   Username: admin@shopizer.com
